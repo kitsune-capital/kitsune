@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-cvm/
+*.db
+.bun-cache/
+.harness/
+.space-build/
